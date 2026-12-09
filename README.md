@@ -26,6 +26,10 @@ Sebagai pembanding, digunakan arsitektur U-Net dengan konfigurasi pelatihan dan 
 
 ## Hasil Eksperimen
 
+Pelatihan dan evaluasi U-Net serta PMRNet dilakukan di [notebook Kaggle](https://www.kaggle.com/code/kafeyangasli/pmrnet-msps-crossdomain-segmentation). 
+
+Tabel dan grafik berikut merangkum hasil evaluasi kedua model pada set uji MSPS.
+
 | Metrik | U-Net | PMRNet |
 |---|---:|---:|
 | Dice Score | 84,54% | 84,20% |
