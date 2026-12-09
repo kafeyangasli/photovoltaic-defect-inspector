@@ -1,0 +1,18 @@
+[theme]
+base = "dark"
+primaryColor = "#69cbb2"
+backgroundColor = "#191c1e"
+secondaryBackgroundColor = "#252a2d"
+textColor = "#edf0f0"
+borderColor = "#3b4447"
+dataframeHeaderBackgroundColor = "#292f32"
+showSidebarBorder = true
+baseRadius = "medium"
+font = "sans serif"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+metricValueFontWeight = 500
+chartCategoricalColors = ["#69cbb2", "#a3b0c4"]
+
+[theme.sidebar]
+backgroundColor = "#202426"
+secondaryBackgroundColor = "#2a3033"

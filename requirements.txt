@@ -1,0 +1,6 @@
+streamlit>=1.55
+numpy
+pandas
+Pillow
+scipy
+torch>=2.4

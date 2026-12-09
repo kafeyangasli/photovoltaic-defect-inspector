@@ -1,0 +1,3 @@
+model,parameters,MACs,approx_FLOPs,median_ms,device
+UNet,7762465,,,23.030084999845712,cuda
+PMRNet,867271,,,29.96587349980473,cuda

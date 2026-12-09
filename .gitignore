@@ -1,0 +1,26 @@
+# Full local test dataset and separately cloned model source
+/tests/
+/PMRNet/
+/experiment_results.zip
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+/.streamlit/secrets.toml
+
+# Local editor and OS files
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

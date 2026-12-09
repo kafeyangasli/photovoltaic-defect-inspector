@@ -1,0 +1,13 @@
+{
+  "input_size": [
+    320,
+    320
+  ],
+  "channels": 1,
+  "normalization": "divide_by_255",
+  "thresholds": {
+    "UNet": 0.45,
+    "PMRNet": 0.5
+  },
+  "seed": 42
+}
