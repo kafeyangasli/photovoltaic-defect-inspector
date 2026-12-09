@@ -1,6 +1,5 @@
 # Full local test dataset and separately cloned model source
 /tests/
-/PMRNet/
 /experiment_results.zip
 
 # Python caches and virtual environments
